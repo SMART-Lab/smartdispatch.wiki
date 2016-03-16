@@ -5,29 +5,29 @@ Simply put, a [Computer Cluster](https://en.wikipedia.org/wiki/Computer_cluster)
 
 A cluster is composed of 4 main parts:
 - The *Login Nodes* allow you to connect to the cluster, setup the software you'll need and launch experiments (jobs) on the Compute Nodes.
-- The Compute Nodes does the heavy lifting as they contain the actual computing resources. They replicate your environment from the login node and run the jobs.
-- The Scheduler is an intermediate between you and the Compute Nodes and is in charge of enforcing the fair share of the resources. It does so by first determining which compute node has the resources you requested, then compute your priority using various factor and then put you at the right spot in the waiting queue.
-- The distributed file system accessible by all the nodes.
+- The *Compute Nodes* does the heavy lifting as they contain the actual computing resources. They replicate your environment from the login node and run the jobs.
+- The *Scheduler* is an intermediate between you and the Compute Nodes and is in charge of enforcing the fair share of the resources. It does so by first determining which compute node has the resources you requested, then determining your priority using various factor, and then it puts you at the right spot in the waiting queue.
+- The *distributed file system* accessible by all the nodes.
 
 # What is Compute Canada?
-[Compute Canada](https://www.computecanada.ca/about/) is a government funded organisation that build, manage and maintain clusters for all Canadian Scientist in academia.
+[Compute Canada](https://www.computecanada.ca/about/) is a government-funded organisation that builds, manages and maintaisn clusters for all Canadian scientists in academia.
 It is composed of 4 child organisations ([regional partners](https://www.computecanada.ca/about/partners/)) that manage the clusters locally in each population basin.
 - [ACENET](http://www.acceleratediscovery.ca/) : (New Brunswick, Nova Scotia, PEI, Newfoundland)
 - [Calcul Québec](http://calculquebec.ca/) : Québec
-- [Compute Ontario](http://computeontario.ca/)(Previously SHARKNET, HPCVL & SciNet) : Ontario
+- [Compute Ontario](http://computeontario.ca/)(Previously SHARCNET, HPCVL & SciNet) : Ontario
 - [WestGrid](https://www.westgrid.ca/) : (British Columbia, Alberta, Saskatchewan,
 Manitoba)
 
 # Creating a Compute Canada account
 To access the clusters you have to first create an account at https://ccdb.computecanada.ca.
-Use a password with at least 8 characters, mixed case letters, digits and special characters. Later you will be asked to create another password with those rules, and it’s really convenient that the two password are the same.
+Use a password with at least 8 characters, mixed-case letters, digits and special characters. Later you will be asked to create another password with those rules, and it’s really convenient that the two password are the same.
 
-After creating your account, you have to apply for a “role” at https://ccdb.computecanada.ca/me/add_role. Which means telling Compute Canada to what professor/supervisor (called sponsor here) you are affiliated. This will allow them to know which cluster you can have access to, and track your usage.
+After creating your account, you have to apply for a “role” at https://ccdb.computecanada.ca/me/add_role. Which means telling Compute Canada to what professor/supervisor (called "sponsor" here) you are affiliated. This will allow them to know which cluster you can have access to, and track your usage.
 
 You will need to wait for your sponsor to accept your request before going to the next step.
 
 ## Choose your clusters
-After receiving confirmation that your sponsor accepted your request, you’ll need to apply for a consortium account at https://ccdb.computecanada.ca/me/facilities. This implies creating a second account with the regional partner (eg: Calcul Québec) that manage the cluster you want access to.
+After receiving confirmation that your sponsor accepted your request, you’ll need to apply for a consortium account at https://ccdb.computecanada.ca/me/facilities. This implies creating a second account with the regional partner (e.g.: Calcul Québec) that manage the cluster you want access to.
 
 The GPU clusters for Calcul Québec are Guillimin, Hadès and Helios. If you need CPU computing power I recommend applying for Mammouth. Ask your sponsor if they have a special allocation on any of those. You can always edit those choices later [here](https://portail.calculquebec.ca/accounts/login/?next=/common/report/userprofile/).
 For more details on what hardware they each offer, visit those pages. [GPUs](https://wiki.calculquebec.ca/w/Tableau_r%C3%A9sum%C3%A9_des_propri%C3%A9t%C3%A9s_des_serveurs_de_Calcul_Qu%C3%A9bec_(acc%C3%A9l%C3%A9rateurs)) & [CPUs](https://wiki.calculquebec.ca/w/Tableau_r%C3%A9sum%C3%A9_des_propri%C3%A9t%C3%A9s_des_serveurs_de_Calcul_Qu%C3%A9bec)
@@ -39,7 +39,7 @@ To log into the clusters, you simply have to ssh to the right entry point of the
 
 **Do not use the interactive node to run full experiments, as this will get you banned.** You can use them for quick tests but not to run full experiments.
 
-You will usually get the Url for a given cluster trough an email from the regional partner but here are some of them.
+You will usually get the URL for a given cluster trough an email from the regional partner but here are some of them.
 ```
 guillimin.hpc.mcgill.ca
 helios.calculquebec.ca
@@ -55,7 +55,7 @@ All cluster will give you access to a library of software that you can access on
 ```
 $ module list
 ```
-Give you the list of what is loaded for your user. (ie: The software you can use at the moment.)
+Give you the list of what is loaded for your user. (i.e.: The software you can use at the moment.)
 
 
 ```
@@ -84,14 +84,14 @@ To load this module at login time, add that command to your ~/.bashrc.
 
 
 ```
-$ module unload <modul_name> 
+$ module unload <module_name> 
 ```
 Unload a given module for the current session
 
 Finally, always read the `module --help` before using it, each cluster will have their own small differences.
 
 ## Local installs
-If you need extra software that is not available trough module, the standard way to install it locally on Linux is in `~/.local`.
+If you need extra software that is not available trough `module`, the standard way to install it locally on Linux is in `~/.local`.
 
 You will probably need to add the following exports to your ~/.bashrc.
 ```
@@ -106,7 +106,7 @@ export PYTHONPATH=~/.local/lib/:~/.local/lib/python2.7/site-packages/:$PYTHONPAT
 If you have a group stack, this might already be there. **Always talk to the person managing your group before installing software.**
 
 ### Using pip
-If you are using python as I do, pip is very useful to install packages locally.
+If you are using python as I do, `pip` is very useful to install packages locally. If you are using Python 3, use `pip3` instead.
 
 ```
 $ pip list
