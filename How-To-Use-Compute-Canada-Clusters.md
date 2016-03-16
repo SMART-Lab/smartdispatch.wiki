@@ -177,8 +177,8 @@ PBS file example `submit.sh`
 #!/bin/bash
 #PBS -V
 #PBS -q test
-#PBS -A jvb-000-ag
-#PBS -l walltime=00:30
+#PBS -A <YOUR_RAPID>
+#PBS -l walltime=15:00
 #PBS -l nodes=1:gpus=1
 
 # Commands #
@@ -189,10 +189,17 @@ wait
 
 Launch with `$ msub submit.sh`
 
+
+**Interactive jobs** or starting a terminal on a compute node.
+```
+$ msub -l walltime=00:00:15:00,nodes=1:gpus=1 -A <YOUR_RAPID> -I -qtest
+```
+Remember that clusters are not meant to be used this way. This should be used for debugging only.
+
 ## Using a dispatcher
 To do the same thing as above with smartdispatch.
 
-`$ smart_dispatch.py -qtest -t00:30 launch nvidia-smi`
+`$ smart_dispatch.py -qtest launch nvidia-smi`
 
 # Managing jobs
 Jobs Status:
@@ -231,7 +238,6 @@ This command will give you information about the current load of the cluster, al
 ```
 $ helios-info
 ```
-
 
 
 
