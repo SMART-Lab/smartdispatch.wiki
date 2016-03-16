@@ -145,6 +145,32 @@ $ pip install --user -e <cloned_folder>
 This will install your cloned repo locally in editable mode which allows you to have your development version available in your system without playing with pythonpaths. _This might not work with old version of canopy._
 
 # Launching jobs
+Once you’re all set it’s time to learn how to launch jobs on the compute nodes.
+
+Here you have 2 choices:
+- Either you learn how to create [PBS](https://en.wikipedia.org/wiki/Portable_Batch_System) (Portable Batch System) files from various sources [1](https://wiki.calculquebec.ca/w/Ex%C3%A9cuter_une_t%C3%A2che/en) [2](http://godzilla.kennedykrieger.org/penguin/usepbs.shtml) [3](https://www.chpc.utah.edu/documentation/software/pbs-scheduler.php) [4](https://hpcc.usc.edu/support/documentation/running-a-job-on-the-hpcc-cluster-using-pbs/) and launch them with _qsub_ or _msub_ depending on the cluster
+- Or you learn to use tools like Jobman/Jobdispatch or [Smart Dispatch](https://github.com/SMART-Lab/smartdispatch/) that handle most/all of the boilerplate for you and more.
+
+I strongly recommend using the latter.
+
+
+The following concepts will be useful in both cases.
+
+**Queue**:
+
+A queue is a waiting list to use a specific set of resources. For example on Guillimin, the k20 queue will run your job on nodes that have 64 GB of ram 16 cores and two k20 GPUs.
+
+To list all existing queues on a given cluster, you can use `qstat -Q` or take a look at the full not quite up to date [list](https://wiki.calculquebec.ca/w/Ex%C3%A9cuter_une_t%C3%A2che/en#Additional_server-specific_documentation) on Calcul Quebec’s wiki.
+
+The _test_ queues are meant to help you test your code rapidly before launching huge experiments. They have a small max_walltime, which ensures that your test will start quickly with high priority.
+
+
+**Walltime**:
+
+Walltime is the maximum time you think your code will run. The job will be killed after the walltime is reached.
+It’s important to know your running time because the smaller walltime you ask for, the faster your jobs will start (ie: higher priority).
+
+
 ## PBS files + msub/qsub
 ## Using a dispatcher
 # Managing jobs
