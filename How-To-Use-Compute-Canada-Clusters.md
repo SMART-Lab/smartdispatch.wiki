@@ -4,7 +4,7 @@ Simply put, a [Computer Cluster](https://en.wikipedia.org/wiki/Computer_cluster)
 [[https://github.com/SMART-Lab/smartdispatch/blob/master/wiki/images/cluster_overview.png|alt=Cluster Overview]]
 
 A cluster is composed of 4 main parts:
-- The Login Nodes allow you to connect to the cluster, setup the software you'll need and launch experiments(jobs) on the Compute Nodes.
+- The *Login Nodes* allow you to connect to the cluster, setup the software you'll need and launch experiments (jobs) on the Compute Nodes.
 - The Compute Nodes does the heavy lifting as they contain the actual computing resources. They replicate your environment from the login node and run the jobs.
 - The Scheduler is an intermediate between you and the Compute Nodes and is in charge of enforcing the fair share of the resources. It does so by first determining which compute node has the resources you requested, then compute your priority using various factor and then put you at the right spot in the waiting queue.
 - The distributed file system accessible by all the nodes.
