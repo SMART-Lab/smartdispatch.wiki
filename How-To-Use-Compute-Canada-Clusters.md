@@ -172,5 +172,26 @@ It’s important to know your running time because the smaller walltime you ask 
 
 
 ## PBS files + msub/qsub
+PBS file example `submit.sh`
+```
+#!/bin/bash
+#PBS -V
+#PBS -q test
+#PBS -A jvb-000-ag
+#PBS -l walltime=00:30
+#PBS -l nodes=1:gpus=1
+
+# Commands #
+nvidia-smi
+
+wait
+```
+
+Launch with `$ msub submit.sh`
+
 ## Using a dispatcher
+To do the same thing as above with smartdispatch.
+
+`$ smart_dispatch.py -qtest -t00:30 launch nvidia-smi`
+
 # Managing jobs
