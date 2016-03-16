@@ -14,7 +14,7 @@ A cluster is composed of 4 main parts:
 It is composed of 4 child organisations ([regional partners](https://www.computecanada.ca/about/partners/)) that manage the clusters locally in each population basin.
 - [ACENET](http://www.acceleratediscovery.ca/) : (New Brunswick, Nova Scotia, PEI, Newfoundland)
 - [Calcul Québec](http://calculquebec.ca/) : Québec
-- [Compute Ontario](http://computeontario.ca/)(Previously SHARCNET, HPCVL & SciNet) : Ontario
+- [Compute Ontario](http://computeontario.ca/) (Previously SHARCNET, HPCVL & SciNet) : Ontario
 - [WestGrid](https://www.westgrid.ca/) : (British Columbia, Alberta, Saskatchewan,
 Manitoba)
 
