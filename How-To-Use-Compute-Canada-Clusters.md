@@ -195,3 +195,43 @@ To do the same thing as above with smartdispatch.
 `$ smart_dispatch.py -qtest -t00:30 launch nvidia-smi`
 
 # Managing jobs
+Jobs Status:
+
+R = Running
+
+Q = Queued
+
+C = Completed
+
+E = Error
+
+To monitor the status of your jobs:
+```
+$ qstat -u $USER
+```
+
+To see the status of your job on a given queue:
+```
+$ qstat -u $USER gpu_1
+```
+
+To see a guestimate of when your job will start: (Note: Don't be obsess with that, launch your job and go get a coffee.)
+```
+$ showstart <job_id>
+```
+
+To kill a job:
+```
+$ qdel <job_id>
+```
+
+# Cluster Specific Commands
+## Helios
+This command will give you information about the current load of the cluster, allocation and disk quota usage: 
+```
+$ helios-info
+```
+
+
+
+
