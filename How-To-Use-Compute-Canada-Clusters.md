@@ -20,7 +20,7 @@ Manitoba)
 
 # Creating a Compute Canada account
 To access the clusters you have to first create an account at https://ccdb.computecanada.ca.
-Use a password with at least 8 characters, mixed-case letters, digits and special characters. Later you will be asked to create another password with those rules, and it’s really convenient that the two password are the same.
+Use a password with at least 8 characters, mixed-case letters, digits and special characters. Later you will be asked to create another password with those rules, and it’s really convenient that the two passwords are the same.
 
 After creating your account, you have to apply for a “role” at https://ccdb.computecanada.ca/me/add_role. Which means telling Compute Canada to what professor/supervisor (called "sponsor" here) you are affiliated. This will allow them to know which cluster you can have access to, and track your usage.
 
