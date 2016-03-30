@@ -29,7 +29,7 @@ You will need to wait for your sponsor to accept your request before going to th
 ## Choose your clusters
 After receiving confirmation that your sponsor accepted your request, you’ll need to apply for a consortium account at https://ccdb.computecanada.ca/me/facilities. This implies creating a second account with the regional partner (e.g.: Calcul Québec) that manage the cluster you want access to.
 
-The GPU clusters for Calcul Québec are Guillimin, Hadès and Helios. If you need CPU computing power I recommend applying for Mammouth. Ask your sponsor if they have a special allocation on any of those. You can always edit those choices later [here](https://portail.calculquebec.ca/accounts/login/?next=/common/report/userprofile/).
+The GPU clusters for Calcul Québec are Guillimin, Hadès and Helios. If you need CPU computing power I recommend applying for Mammouth. Ask your sponsor if they have a special allocation on any of those. You can always edit those choices later [here](https://portail.calculquebec.ca/common/report/userprofile/).
 For more details on what hardware they each offer, visit those pages. [GPUs](https://wiki.calculquebec.ca/w/Tableau_r%C3%A9sum%C3%A9_des_propri%C3%A9t%C3%A9s_des_serveurs_de_Calcul_Qu%C3%A9bec_(acc%C3%A9l%C3%A9rateurs)) & [CPUs](https://wiki.calculquebec.ca/w/Tableau_r%C3%A9sum%C3%A9_des_propri%C3%A9t%C3%A9s_des_serveurs_de_Calcul_Qu%C3%A9bec)
 
 Note: The password you choose here and the given username will be the one used to log in those clusters.
@@ -238,6 +238,5 @@ This command will give you information about the current load of the cluster, al
 ```
 $ helios-info
 ```
-
 
 
