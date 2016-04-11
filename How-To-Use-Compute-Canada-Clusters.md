@@ -10,7 +10,7 @@ A cluster is composed of 4 main parts:
 - The *distributed file system* accessible by all the nodes.
 
 # What is Compute Canada?
-[Compute Canada](https://www.computecanada.ca/about/) is a government-funded organisation that builds, manages and maintaisn clusters for all Canadian scientists in academia.
+[Compute Canada](https://www.computecanada.ca/about/) is a government-funded organization that builds, manages and maintains clusters for all Canadian scientists in academia.
 It is composed of 4 child organisations ([regional partners](https://www.computecanada.ca/about/partners/)) that manage the clusters locally in each population basin.
 - [ACENET](http://www.acceleratediscovery.ca/) : (New Brunswick, Nova Scotia, PEI, Newfoundland)
 - [Calcul Québec](http://calculquebec.ca/) : Québec
