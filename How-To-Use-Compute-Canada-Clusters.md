@@ -139,6 +139,12 @@ Will install the development version of that package locally in `~/.local`. This
 
 
 ```
+$ pip install --user git+<git_repo_url>@<branch_name>
+```
+Same as above but for a given branch.
+
+
+```
 $ git clone <git_repo_url>
 $ pip install --user -e <cloned_folder>
 ```
@@ -238,5 +244,4 @@ This command will give you information about the current load of the cluster, al
 ```
 $ helios-info
 ```
-
 
